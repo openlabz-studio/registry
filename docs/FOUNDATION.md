@@ -1,0 +1,3 @@
+# OpenLabz Registry — Public Foundation
+
+Public distribution metadata only. No source code, customer data, credentials or private keys. No production releases currently authorized by this document. Target signed catalog, immutable version manifests, public trust metadata and downloadable artifacts. Verify artifact availability and signatures before atomic promotion of stable channel. Manager and website consume the same catalog. Reject unsigned or incomplete metadata; retain previous valid catalog on failure. Release signing keys are separate from license and root keys. Public workflows may process public metadata only, not private builds. Target catalog/, products/, channels/, manifests/, trust/, schemas/. No live catalog or workflow yet.
